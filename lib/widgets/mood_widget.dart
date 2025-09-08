@@ -80,7 +80,7 @@ class MoodWidget extends StatelessWidget {
                 value: value,
                 backgroundColor: const Color(0xffE2E9F3),
                 color: color,
-                minHeight: 20.h,
+                minHeight: 20,
               ),
               Positioned(
                 left: (barWidth * value) - 30.w, // Text position dynamically
